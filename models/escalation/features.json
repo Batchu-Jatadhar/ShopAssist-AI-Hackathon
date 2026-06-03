@@ -1,0 +1,15 @@
+[
+  "consecutive_negative",
+  "repeat_issue_count",
+  "session_length",
+  "sentiment_trend",
+  "category_0",
+  "category_1",
+  "category_2",
+  "category_3",
+  "category_4",
+  "category_5",
+  "message_length_score",
+  "punctuation_score",
+  "urgency_score"
+]

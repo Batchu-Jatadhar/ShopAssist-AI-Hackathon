@@ -1,0 +1,5 @@
+# Model weights are not committed to git.
+# Run these scripts to generate them locally:
+# python training/emotion/train.py
+# python training/escalation/train.py
+# python training/train_reward_bootstrap.py

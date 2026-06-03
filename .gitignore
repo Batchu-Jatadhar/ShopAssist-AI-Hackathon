@@ -1,0 +1,46 @@
+# Environment
+.env
+.env.local
+
+# Model weights (too large for git)
+models/emotion/model.safetensors
+models/emotion/pytorch_model.bin
+models/emotion_roberta/model.safetensors
+models/emotion_roberta/pytorch_model.bin
+models/escalation/escalation_model.joblib
+models/reward_model/reward_classifier.joblib
+models/reward_model/tfidf_vectorizer.joblib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+.cache/
+.next/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs & Junk
+*.log
+nul
+messages_dump.txt
+recovered_step_301.txt
+committed_files.txt
+ignored_files.txt
+
+# Training checkpoints and results
+results/
+*.tsbuildinfo
+
